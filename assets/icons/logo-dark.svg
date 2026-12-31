@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 52" fill="none" role="img" aria-label="Mahadev Interior Decorator">
+  <g stroke="#202321" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M6 25L24 9L42 25"/>
+    <path d="M11 21V43H37V21"/>
+    <path d="M18 43V29H30V43" stroke="#B87860"/>
+    <path d="M24 9V21" stroke="#B87860" stroke-width="1.2"/>
+    <rect x="21" y="23" width="6" height="3" fill="#B87860" stroke="none"/>
+  </g>
+  <text x="54" y="25" font-family="Playfair Display, Georgia, serif" font-size="18.5" font-weight="600" letter-spacing="1.4" fill="#202321">MAHADEV</text>
+  <text x="55" y="40" font-family="DM Sans, Arial, sans-serif" font-size="9.5" font-weight="500" letter-spacing="2.6" fill="#89877F">INTERIOR DECORATOR</text>
+</svg>

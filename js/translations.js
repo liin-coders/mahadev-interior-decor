@@ -1,0 +1,385 @@
+/* ==========================================================================
+   MAHADEV INTERIOR DECORATOR — Central Bilingual Dictionary (EN / HI)
+   Natural Indian English & Natural Hindi
+   ========================================================================== */
+window.MAHADEV_I18N = {
+  en: {
+    // Navigation & Header
+    "nav.home": "Home",
+    "nav.about": "About",
+    "nav.projects": "Projects",
+    "nav.gallery": "Gallery",
+    "nav.services": "Services",
+    "nav.contact": "Contact",
+    "nav.bookCta": "Book Appointment",
+    "nav.searchPlaceholder": "Search pages, services, ceiling, modular kitchen, glass work...",
+    "nav.searchLabel": "Quick Studio Search",
+    "nav.noResults": "No matching pages or services found. Try searching 'kitchen', 'ceiling', 'living room', or 'contact'.",
+
+    // Mega Menu Services (12)
+    "svc.interiorDecoration": "Interior Decoration",
+    "svc.interiorDecorationDesc": "Complete interior styling, wall finishes & decor",
+    "svc.residentialInteriors": "Residential Interiors",
+    "svc.residentialInteriorsDesc": "Thoughtful spaces tailored for Indian homes",
+    "svc.livingRoom": "Living Room Design",
+    "svc.livingRoomDesc": "TV units, feature walls & welcoming seating",
+    "svc.bedroom": "Bedroom Interiors",
+    "svc.bedroomDesc": "Calm master suites, wardrobes & warm lighting",
+    "svc.modularKitchen": "Modular Kitchen",
+    "svc.modularKitchenDesc": "Ergonomic cabinetry, granite counters & storage",
+    "svc.falseCeiling": "False Ceiling",
+    "svc.falseCeilingDesc": "PVC, gypsum & layered cove ceiling designs",
+    "svc.popCeiling": "POP Ceiling",
+    "svc.popCeilingDesc": "Sculpted plaster contours & cornice detailing",
+    "svc.aluminiumWork": "Aluminium Work",
+    "svc.aluminiumWorkDesc": "Durable sliding doors, windows & partitions",
+    "svc.glassWork": "Glass Work",
+    "svc.glassWorkDesc": "Toughened glass partitions, railings & doors",
+    "svc.commercialInteriors": "Commercial Interiors",
+    "svc.commercialInteriorsDesc": "Offices, showrooms, studios & retail interiors",
+    "svc.spacePlanning": "Space Planning",
+    "svc.spacePlanningDesc": "Practical circulation & balanced room layouts",
+    "svc.exteriorDecoration": "Exterior Decoration",
+    "svc.exteriorDecorationDesc": "Modern elevations, louvers & facade finishes",
+    "mega.asideLabel": "Kathua Design Studio",
+    "mega.asideTitle": "Plan Your Space With Us",
+    "mega.asideText": "Visit our studio at Pathania Market, Kathua or share your room photos on WhatsApp for a consultation.",
+    "mega.asideBtn": "Book a Consultation",
+
+    // Hero Slides (4)
+    "hero.eyebrow1": "Mahadev Interior Decorator • Kathua, J&K",
+    "hero.title1": "Spaces That Reflect Your Lifestyle.",
+    "hero.desc1": "Discover thoughtfully designed interiors that bring together comfort, elegance and functionality.",
+    "hero.btn1a": "Explore Our Work",
+    "hero.btn1b": "Book an Appointment",
+
+    "hero.eyebrow2": "Contemporary Indian Interiors",
+    "hero.title2": "Modern Interiors, Timeless Appeal.",
+    "hero.desc2": "Transform your home with carefully selected colours, textures and contemporary design ideas.",
+    "hero.btn2a": "View Projects",
+    "hero.btn2b": "Contact Us",
+
+    "hero.eyebrow3": "Residential & Commercial Design",
+    "hero.title3": "Beautiful Spaces Begin With Great Ideas.",
+    "hero.desc3": "Explore creative interior decoration concepts for homes and commercial spaces.",
+    "hero.btn3a": "Explore Gallery",
+    "hero.btn3b": "Talk to Us",
+
+    "hero.eyebrow4": "Complete Interior & Exterior Solutions",
+    "hero.title4": "Make Every Corner Feel Special.",
+    "hero.desc4": "Give your space a fresh identity with elegant interior and exterior decoration.",
+    "hero.btn4a": "Book a Visit",
+    "hero.btn4b": "WhatsApp Us",
+
+    // Home Section 2: Intro
+    "intro.eyebrow": "About Our Studio",
+    "intro.title": "Thoughtful Interiors. Beautiful Living.",
+    "intro.p1": "Located at Pathania Market in Ward 1, Kathua, Mahadev Interior Decorator brings together contemporary aesthetics, practical space planning, and attentive workmanship for residential and commercial spaces across Kathua and Jammu & Kashmir.",
+    "intro.p2": "Every room tells a story through its proportions, lighting, textures, and colour palette. Whether you are updating a living room with a bespoke LED TV panel and false ceiling, planning an ergonomic modular kitchen, or refreshing an office cabin, we listen closely to your lifestyle and budget before shaping practical design options.",
+    "intro.pillar1": "Tailored Interior Decoration & Wall Finishes",
+    "intro.pillar2": "Functional Layouts & Balanced Space Aesthetics",
+    "intro.pillar3": "Thoughtful Material, Texture & Colour Selection",
+    "intro.pillar4": "Residential Homes & Commercial Workspaces",
+    "intro.cta": "Discover Our Philosophy",
+    "intro.ratingLabel": "Google Rating (65 Reviews)",
+
+    // Home Section 3: Services
+    "services.eyebrow": "Our Capabilities",
+    "services.title": "Crafted Interior & Exterior Decoration Services.",
+    "services.desc": "From false ceilings and modular kitchens to aluminium, glass, and complete home decoration in Kathua, explore tailored solutions designed for everyday Indian living.",
+    "services.explore": "Explore",
+
+    // Home Section 4: Why Choose Us
+    "why.eyebrow": "Why Mahadev Interior Decorator",
+    "why.title": "Designed Around How You Actually Live & Work.",
+    "why.desc": "We believe great interiors are born from honest conversation, practical detailing, and respect for your space.",
+    "why.1.title": "Creative Design Ideas",
+    "why.1.desc": "Fresh, customisable concepts for ceilings, feature walls, lighting, and furniture layouts that suit your room dimensions.",
+    "why.2.title": "Contemporary Design Inspiration",
+    "why.2.desc": "Up-to-date textures, fluted laminates, CNC jaali detailing, and warm cove lighting inspired by modern Indian architecture.",
+    "why.3.title": "Customer-Focused Approach",
+    "why.3.desc": "Cooperative discussions where your preferences, daily habits, and comfort guide every colour and material choice.",
+    "why.4.title": "Attention to Details",
+    "why.4.desc": "Careful focus on edge finishes, concealed wiring, lighting alignment, and neat installation across every surface.",
+    "why.5.title": "Functional Space Planning",
+    "why.5.desc": "Layouts that maximise storage, natural airflow, and smooth movement without overcrowding your rooms.",
+    "why.6.title": "Multiple Interior Decoration Options",
+    "why.6.desc": "Explore varied material finishes—from PVC and POP ceilings to modular kitchens, glass partitions, and aluminium work—all under one roof.",
+
+    // Home Section 5: Featured Projects
+    "featured.eyebrow": "Selected Showcase",
+    "featured.title": "Featured Interior & Exterior Showcases.",
+    "featured.viewAll": "View All Projects",
+    "featured.note": "Transparency Note: Visuals labelled 'Design Showcase' highlight work styles and finishes we offer, while visuals labelled 'Illustrative Concept' represent design inspiration concepts and are not presented as completed client projects.",
+
+    // Home Section 6: Reviews
+    "reviews.eyebrow": "Client Feedback",
+    "reviews.title": "Trusted by Homeowners & Businesses in Kathua.",
+    "reviews.verifiedBadge": "Verified Google Review",
+    "reviews.demoBadge": "Demonstration / Sample Review",
+    "reviews.summaryText": "4.9 out of 5 based on 65 Google Reviews",
+
+    // Home Section 7: Instagram
+    "insta.eyebrow": "@mahadev_interior",
+    "insta.title": "A Glimpse Into Our Design World.",
+    "insta.btn": "View on Instagram",
+    "insta.disclaimer": "Note: The visual highlights above are curated interior design showcase frames. Click 'View on Instagram' to explore live posts directly on @mahadev_interior.",
+
+    // FAQ Headings
+    "faq.eyebrow": "Questions & Answers",
+    "faq.title": "Everything You Need to Know Before We Begin.",
+    "faq.desc": "Clear, direct answers about interior decoration services in Kathua, consultations, and how to share your space ideas.",
+
+    // Final CTA
+    "cta.eyebrow": "Start Your Transformation",
+    "cta.title": "Ready to Give Your Space a New Look?",
+    "cta.desc": "Book a consultation at our Pathania Market studio in Kathua or message us directly on WhatsApp with your room photos and ideas.",
+    "cta.book": "Book an Appointment",
+    "cta.whatsapp": "Chat on WhatsApp",
+
+    // Pages Hero & Breadcrumbs
+    "about.heroTitle": "Crafting Calm, Contemporary Spaces in Kathua.",
+    "about.heroDesc": "A customer-first interior decoration studio focused on thoughtful aesthetics, practical layouts, and refined finishes for homes and commercial interiors.",
+    "projects.heroTitle": "Spaces Designed With Creativity.",
+    "projects.heroDesc": "Explore residential interiors, modular kitchens, PVC & POP ceilings, glass work, aluminium sections, and exterior decoration showcases.",
+    "gallery.heroTitle": "Architectural Visual Gallery.",
+    "gallery.heroDesc": "Browse curated interior and exterior photography across living rooms, bedrooms, kitchens, ceilings, glass, and aluminium detailing.",
+    "appointment.heroTitle": "Let's Discuss Your Space.",
+    "appointment.heroDesc": "Share your preferred consultation date, time slot, and project requirements. Your request opens directly in WhatsApp for quick confirmation.",
+    "contact.heroTitle": "Visit Our Kathua Studio or Reach Out Directly.",
+    "contact.heroDesc": "We are open Monday to Sunday from 10:00 AM to 8:00 PM at Ward 1, Pathania Market, Opposite Canara Bank, Kathua.",
+
+    // Filters
+    "filter.all": "All Projects",
+    "filter.allGallery": "All",
+    "filter.living-room": "Living Room",
+    "filter.bedroom": "Bedroom",
+    "filter.modular-kitchen": "Modular Kitchen",
+    "filter.kitchen": "Kitchen",
+    "filter.false-ceiling": "False Ceiling",
+    "filter.ceiling": "Ceiling",
+    "filter.pop-design": "POP Design",
+    "filter.glass-work": "Glass Work",
+    "filter.aluminium-work": "Aluminium Work",
+    "filter.commercial-interiors": "Commercial Interiors",
+    "filter.exterior-decoration": "Exterior Decoration",
+    "filter.exterior": "Exterior",
+
+    // Forms
+    "form.fullName": "Full Name",
+    "form.mobile": "Mobile Number",
+    "form.email": "Email Address",
+    "form.date": "Preferred Appointment Date",
+    "form.time": "Preferred Time Slot",
+    "form.propertyType": "Property Type",
+    "form.service": "Service Required",
+    "form.location": "Location / Area",
+    "form.budget": "Approximate Project Budget",
+    "form.message": "Additional Message / Room Details",
+    "form.submitAppt": "Send Appointment Request via WhatsApp",
+    "form.submitContact": "Send Message via WhatsApp",
+    "form.apptNote": "Please note: Selected dates and time slots represent your preferred consultation window, not an automatically confirmed booking. Your appointment request will be reviewed and confirmed by Mahadev Interior Decorator.",
+
+    // Footer
+    "footer.brandDesc": "Contemporary residential & commercial interior decoration studio in Kathua, Jammu & Kashmir.",
+    "footer.quickLinks": "Quick Links",
+    "footer.ourServices": "Our Services",
+    "footer.contactInfo": "Contact Information",
+    "footer.hours": "Business Hours",
+    "footer.paymentNote": "In-studio accepted payment methods (informational only; no online checkout on this website):",
+    "footer.privacy": "Privacy Policy",
+    "footer.terms": "Terms & Conditions",
+    "footer.backTop": "Back to Top",
+    "footer.designedBy": "Designed & Developed by"
+  },
+
+  hi: {
+    // Navigation & Header
+    "nav.home": "होम",
+    "nav.about": "हमारे बारे में",
+    "nav.projects": "प्रोजेक्ट्स",
+    "nav.gallery": "गैलरी",
+    "nav.services": "सेवाएं",
+    "nav.contact": "संपर्क करें",
+    "nav.bookCta": "अपॉइंटमेंट बुक करें",
+    "nav.searchPlaceholder": "पेज, सेवाएं, किचन, फॉल्स सीलिंग, ग्लास वर्क खोजें...",
+    "nav.searchLabel": "त्वरित स्टूडियो खोज",
+    "nav.noResults": "कोई परिणाम नहीं मिला। कृपया 'किचन', 'सीलिंग', 'लिविंग रूम' या 'संपर्क' खोजें।",
+
+    // Mega Menu Services (12)
+    "svc.interiorDecoration": "इंटीरियर डेकोरेशन",
+    "svc.interiorDecorationDesc": "संपूर्ण इंटीरियर स्टाइलिंग, वॉल फिनिश और सजावट",
+    "svc.residentialInteriors": "रेजिडेंशियल इंटीरियर",
+    "svc.residentialInteriorsDesc": "भारतीय घरों के लिए आरामदायक और आधुनिक डिज़ाइन",
+    "svc.livingRoom": "लिविंग रूम डिज़ाइन",
+    "svc.livingRoomDesc": "एलईडी टीवी यूनिट, फीचर वॉल और आकर्षक सीटिंग",
+    "svc.bedroom": "बेडरूम इंटीरियर",
+    "svc.bedroomDesc": "शांत मास्टर बेडरूम, वॉर्डरोब और वॉर्म लाइटिंग",
+    "svc.modularKitchen": "मॉड्यूलर किचन",
+    "svc.modularKitchenDesc": "आधुनिक कैबिनेट, ग्रेनाइट काउंटर और स्मार्ट स्टोरेज",
+    "svc.falseCeiling": "फॉल्स सीलिंग",
+    "svc.falseCeilingDesc": "पीवीसी, जिप्सम और लेयर्ड कोव सीलिंग डिज़ाइन",
+    "svc.popCeiling": "पीओपी सीलिंग",
+    "svc.popCeilingDesc": "कस्टम प्लास्टर डिज़ाइन और सुंदर कॉर्निस वर्क",
+    "svc.aluminiumWork": "एल्यूमिनियम वर्क",
+    "svc.aluminiumWorkDesc": "मजबूत स्लाइडिंग दरवाजे, खिड़कियां और पार्टीशन",
+    "svc.glassWork": "ग्लास वर्क",
+    "svc.glassWorkDesc": "टफन्ड ग्लास पार्टीशन, रेलिंग और दरवाजे",
+    "svc.commercialInteriors": "कमर्शियल इंटीरियर",
+    "svc.commercialInteriorsDesc": "ऑफिस, शोरूम, स्टूडियो और दुकानों का इंटीरियर",
+    "svc.spacePlanning": "स्पेस प्लानिंग",
+    "svc.spacePlanningDesc": "जगह का सही और व्यावहारिक उपयोग",
+    "svc.exteriorDecoration": "एक्सटीरियर डेकोरेशन",
+    "svc.exteriorDecorationDesc": "आधुनिक बाहरी एलिवेशन, लूवर्स और फसाड डिज़ाइन",
+    "mega.asideLabel": "कठुआ डिज़ाइन स्टूडियो",
+    "mega.asideTitle": "अपने स्पेस की योजना बनाएं",
+    "mega.asideText": "पठानिया मार्केट, कठुआ में हमारे स्टूडियो आएं या परामर्श के लिए व्हाट्सएप पर कमरे की फोटो भेजें।",
+    "mega.asideBtn": "परामर्श बुक करें",
+
+    // Hero Slides (4)
+    "hero.eyebrow1": "महादेव इंटीरियर डेकोरेटर • कठुआ, जम्मू और कश्मीर",
+    "hero.title1": "ऐसे स्पेस जो आपकी जीवनशैली को दर्शाएं।",
+    "hero.desc1": "आराम, सुंदरता और उपयोगिता का सुंदर संगम लाने वाले आधुनिक इंटीरियर डिज़ाइन देखें।",
+    "hero.btn1a": "हमारा काम देखें",
+    "hero.btn1b": "अपॉइंटमेंट बुक करें",
+
+    "hero.eyebrow2": "समकालीन भारतीय इंटीरियर",
+    "hero.title2": "आधुनिक इंटीरियर, सदाबहार आकर्षण।",
+    "hero.desc2": "चुनिंदा रंगों, टेक्सचर और समकालीन डिज़ाइन आइडियाज़ के साथ अपने घर को नया रूप दें।",
+    "hero.btn2a": "प्रोजेक्ट्स देखें",
+    "hero.btn2b": "संपर्क करें",
+
+    "hero.eyebrow3": "घरेलू एवं कमर्शियल डिज़ाइन",
+    "hero.title3": "खूबसूरत स्पेस की शुरुआत बेहतरीन आइडिया से होती है।",
+    "hero.desc3": "घरों और कमर्शियल स्थानों के लिए रचनात्मक इंटीरियर डेकोरेशन के विकल्प जानें।",
+    "hero.btn3a": "गैलरी देखें",
+    "hero.btn3b": "हमसे बात करें",
+
+    "hero.eyebrow4": "संपूर्ण इंटीरियर और एक्सटीरियर समाधान",
+    "hero.title4": "हर कोने को बनाएं बेहद खास।",
+    "hero.desc4": "आकर्षक इंटीरियर और एक्सटीरियर डेकोरेशन के साथ अपने घर या ऑफिस को नई पहचान दें।",
+    "hero.btn4a": "विज़िट बुक करें",
+    "hero.btn4b": "व्हाट्सएप करें",
+
+    // Home Section 2: Intro
+    "intro.eyebrow": "हमारे स्टूडियो का परिचय",
+    "intro.title": "सोच-समझकर बने इंटीरियर। खूबसूरत जीवन।",
+    "intro.p1": "वार्ड 1, पठानिया मार्केट, कठुआ में स्थित महादेव इंटीरियर डेकोरेटर आपके घर और व्यावसायिक स्थानों के लिए आधुनिक सुंदरता, व्यावहारिक स्पेस प्लानिंग और बेहतरीन कारीगरी लेकर आता है।",
+    "intro.p2": "चाहे आप लिविंग रूम के लिए एलईडी टीवी पैनल और फॉल्स सीलिंग बनवाना चाहते हों, मॉड्यूलर किचन की योजना बना रहे हों, या ऑफिस केबिन को नया रूप देना चाहते हों—हम आपकी जरूरतों और बजट को समझकर बेहतर विकल्प सुझाते हैं।",
+    "intro.pillar1": "आकर्षक इंटीरियर डेकोरेशन और वॉल फिनिश",
+    "intro.pillar2": "उपयोगी लेआउट और संतुलित स्पेस प्लानिंग",
+    "intro.pillar3": "उचित मटेरियल, टेक्सचर और रंगों का चयन",
+    "intro.pillar4": "घरेलू और कमर्शियल दोनों स्थानों के लिए सेवाएं",
+    "intro.cta": "हमारी डिज़ाइन सोच जानें",
+    "intro.ratingLabel": "गूगल रेटिंग (65 रिव्यूज़)",
+
+    // Home Section 3: Services
+    "services.eyebrow": "हमारी सेवाएं",
+    "services.title": "आधुनिक इंटीरियर और एक्सटीरियर डेकोरेशन सेवाएं।",
+    "services.desc": "कठुआ में फॉल्स सीलिंग, पीओपी, मॉड्यूलर किचन, ग्लास वर्क और एल्यूमिनियम वर्क से लेकर संपूर्ण होम डेकोरेशन तक।",
+    "services.explore": "विस्तार से देखें",
+
+    // Home Section 4: Why Choose Us
+    "why.eyebrow": "हमें क्यों चुनें",
+    "why.title": "आपकी रोज़मर्रा की ज़रूरतों के अनुसार डिज़ाइन।",
+    "why.desc": "हमारा मानना है कि अच्छा इंटीरियर स्पष्ट संवाद, बारीक कारीगरी और आपकी पसंद के सम्मान से बनता है।",
+    "why.1.title": "रचनात्मक डिज़ाइन आइडियाज़",
+    "why.1.desc": "आपके कमरे के आकार के अनुसार सीलिंग, फीचर वॉल, लाइटिंग और फर्नीचर लेआउट के नए और कस्टमाइज़ विकल्प।",
+    "why.2.title": "आधुनिक डिज़ाइन प्रेरणा",
+    "why.2.desc": "ट्रेंडिंग टेक्सचर, सीएनसी जाली, वुडन लैमिनेट और सॉफ्ट कोव लाइटिंग के लेटेस्ट विकल्प।",
+    "why.3.title": "ग्राहक-केंद्रित दृष्टिकोण",
+    "why.3.desc": "सहयोगी व्यवहार और स्पष्ट चर्चा, ताकि हर रंग और मटेरियल आपकी पसंद के अनुरूप हो।",
+    "why.4.title": "बारीकियों पर विशेष ध्यान",
+    "why.4.desc": "साफ-सुथरी फिनिशिंग, छिपी हुई वायरिंग और सटीक इंस्टॉलेशन पर पूरा ध्यान।",
+    "why.5.title": "व्यावहारिक स्पेस प्लानिंग",
+    "why.5.desc": "ऐसे लेआउट जो कमरे को खुला रखते हुए पर्याप्त स्टोरेज और सुविधा प्रदान करें।",
+    "why.6.title": "एक ही स्थान पर अनेक विकल्प",
+    "why.6.desc": "पीवीसी व पीओपी सीलिंग, मॉड्यूलर किचन, ग्लास और एल्यूमिनियम वर्क के विविध विकल्प एक साथ।",
+
+    // Home Section 5: Featured Projects
+    "featured.eyebrow": "चुनिंदा झलकियाँ",
+    "featured.title": "प्रमुख इंटीरियर और एक्सटीरियर शोकेस।",
+    "featured.viewAll": "सभी प्रोजेक्ट्स देखें",
+    "featured.note": "पारदर्शिता नोट: 'डिज़ाइन शोकेस' लेबल वाली तस्वीरें हमारी कार्यशैली दर्शाती हैं, जबकि 'उदाहरण अवधारणा' लेबल वाली तस्वीरें केवल डिज़ाइन प्रेरणा के लिए हैं।",
+
+    // Home Section 6: Reviews
+    "reviews.eyebrow": "ग्राहक अनुभव",
+    "reviews.title": "कठुआ में ग्राहकों का विश्वास और सराहना।",
+    "reviews.verifiedBadge": "सत्यापित गूगल रिव्यू",
+    "reviews.demoBadge": "डेमो / सैंपल रिव्यू",
+    "reviews.summaryText": "65 गूगल रिव्यूज़ के आधार पर 4.9 / 5 रेटिंग",
+
+    // Home Section 7: Instagram
+    "insta.eyebrow": "@mahadev_interior",
+    "insta.title": "हमारी डिज़ाइन दुनिया की एक झलक।",
+    "insta.btn": "इंस्टाग्राम पर देखें",
+    "insta.disclaimer": "नोट: ऊपर दिखाए गए विज़ुअल्स डिज़ाइन शोकेस हैं। लाइव पोस्ट देखने के लिए 'इंस्टाग्राम पर देखें' पर क्लिक करें।",
+
+    // FAQ Headings
+    "faq.eyebrow": "अक्सर पूछे जाने वाले प्रश्न",
+    "faq.title": "शुरुआत से पहले आपके महत्वपूर्ण सवालों के जवाब।",
+    "faq.desc": "कठुआ में इंटीरियर डेकोरेशन सेवाओं, परामर्श और अपॉइंटमेंट प्रक्रिया से जुड़ी स्पष्ट जानकारी।",
+
+    // Final CTA
+    "cta.eyebrow": "नई शुरुआत करें",
+    "cta.title": "अपने स्पेस को नया रूप देने के लिए तैयार हैं?",
+    "cta.desc": "पठानिया मार्केट, कठुआ में हमारे स्टूडियो पर अपॉइंटमेंट बुक करें या व्हाट्सएप पर सीधे अपने कमरे की तस्वीरें साझा करें।",
+    "cta.book": "अपॉइंटमेंट बुक करें",
+    "cta.whatsapp": "व्हाट्सएप पर बात करें",
+
+    // Pages Hero
+    "about.heroTitle": "कठुआ में आधुनिक और सुकून भरे स्पेस का निर्माण।",
+    "about.heroDesc": "एक ग्राहक-केंद्रित इंटीरियर डेकोरेशन स्टूडियो जो सुंदरता, उपयोगिता और बारीक फिनिश पर केंद्रित है।",
+    "projects.heroTitle": "रचनात्मकता के साथ डिज़ाइन किए गए स्पेस।",
+    "projects.heroDesc": "लिविंग रूम, बेडरूम, मॉड्यूलर किचन, पीवीसी और पीओपी सीलिंग, ग्लास व एल्यूमिनियम वर्क के शोकेस देखें।",
+    "gallery.heroTitle": "आर्किटेक्चरल विज़ुअल गैलरी।",
+    "gallery.heroDesc": "लिविंग रूम, बेडरूम, किचन, सीलिंग, ग्लास और एक्सटीरियर डेकोरेशन की चुनिंदा तस्वीरें देखें।",
+    "appointment.heroTitle": "आइए अपने स्पेस पर चर्चा करें।",
+    "appointment.heroDesc": "अपनी पसंदीदा तारीख, समय और आवश्यकता साझा करें। सबमिट करने पर आपका अनुरोध सीधे व्हाट्सएप में तैयार होगा।",
+    "contact.heroTitle": "हमारे कठुआ स्टूडियो आएं या सीधे संपर्क करें।",
+    "contact.heroDesc": "हम सोमवार से रविवार, सुबह 10:00 से रात 8:00 बजे तक वार्ड 1, पठानिया मार्केट, केनरा बैंक के सामने, कठुआ में उपलब्ध हैं।",
+
+    // Filters
+    "filter.all": "सभी प्रोजेक्ट्स",
+    "filter.allGallery": "सभी",
+    "filter.living-room": "लिविंग रूम",
+    "filter.bedroom": "बेडरूम",
+    "filter.modular-kitchen": "मॉड्यूलर किचन",
+    "filter.kitchen": "किचन",
+    "filter.false-ceiling": "फॉल्स सीलिंग",
+    "filter.ceiling": "सीलिंग",
+    "filter.pop-design": "पीओपी डिज़ाइन",
+    "filter.glass-work": "ग्लास वर्क",
+    "filter.aluminium-work": "एल्यूमिनियम वर्क",
+    "filter.commercial-interiors": "कमर्शियल इंटीरियर",
+    "filter.exterior-decoration": "एक्सटीरियर डेकोरेशन",
+    "filter.exterior": "एक्सटीरियर",
+
+    // Forms
+    "form.fullName": "पूरा नाम",
+    "form.mobile": "मोबाइल नंबर",
+    "form.email": "ईमेल पता",
+    "form.date": "पसंदीदा अपॉइंटमेंट तारीख",
+    "form.time": "पसंदीदा समय",
+    "form.propertyType": "प्रॉपर्टी का प्रकार",
+    "form.service": "आवश्यक सेवा",
+    "form.location": "स्थान / क्षेत्र",
+    "form.budget": "अनुमानित बजट",
+    "form.message": "अतिरिक्त संदेश / कमरे का विवरण",
+    "form.submitAppt": "व्हाट्सएप पर अपॉइंटमेंट अनुरोध भेजें",
+    "form.submitContact": "व्हाट्सएप पर संदेश भेजें",
+    "form.apptNote": "कृपया ध्यान दें: चुनी गई तारीख और समय आपकी प्राथमिकता है, स्वतः कन्फर्म बुकिंग नहीं। आपके अनुरोध की समीक्षा कर महादेव इंटीरियर डेकोरेटर द्वारा पुष्टि की जाएगी।",
+
+    // Footer
+    "footer.brandDesc": "कठुआ, जम्मू और कश्मीर में आधुनिक घरेलू एवं कमर्शियल इंटीरियर डेकोरेशन स्टूडियो।",
+    "footer.quickLinks": "त्वरित लिंक",
+    "footer.ourServices": "हमारी सेवाएं",
+    "footer.contactInfo": "संपर्क जानकारी",
+    "footer.hours": "कार्य समय",
+    "footer.paymentNote": "स्टूडियो में स्वीकार्य भुगतान विकल्प (केवल जानकारी हेतु; वेबसाइट पर ऑनलाइन पेमेंट नहीं है):",
+    "footer.privacy": "गोपनीयता नीति",
+    "footer.terms": "नियम एवं शर्तें",
+    "footer.backTop": "ऊपर जाएं",
+    "footer.designedBy": "डिज़ाइन और विकास:"
+  }
+};

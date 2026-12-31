@@ -1,0 +1,19 @@
+{
+  "name": "Mahadev Interior Decorator",
+  "short_name": "Mahadev Interior",
+  "icons": [
+    {
+      "src": "favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#202321",
+  "background_color": "#F6F3ED",
+  "display": "standalone"
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 26" fill="none" role="img" aria-label="LiinStudio">
+  <rect x="1" y="4" width="18" height="18" stroke="#C9B99D" stroke-width="1.4"/>
+  <path d="M7 9V17H14" stroke="#B87860" stroke-width="1.8" stroke-linecap="square"/>
+  <text x="26" y="18" font-family="DM Sans, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#F6F3ED">Liin<tspan fill="#C9B99D" font-weight="400">Studio</tspan></text>
+</svg>
